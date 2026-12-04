@@ -2,7 +2,7 @@
 
 Welcome to the official player guide for **Four+**, a Minecraft overhaul that expands survival, progression, crafting, industry, exploration and late-game combat. This wiki covers the Four+ 2.0.0 development baseline for Minecraft Java Edition 26.3 / NeoForge 26.3.0.99. Released builds may differ; check the version listed on CurseForge.
 
-
+fourtitle.png![alt](url)
 
 ## Start here
 
