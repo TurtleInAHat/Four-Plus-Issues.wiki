@@ -4,7 +4,10 @@ Food has quality levels. Quality can affect the benefits you get from eating. Fr
 
 Check an item's tooltip to see its condition. Some foods can spoil over time.
 
-> **[IMAGE: Two samples of the same food with different quality tooltips.]**
+<p align="center">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/16143b0c4665208756005755e87a5a230b476693/images/Screenshot%202026-12-11%20235221.png" width="250" alt="Beef">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/16143b0c4665208756005755e87a5a230b476693/images/Screenshot%202026-12-11%20235228.png" width="250" alt="Rotten Flesh">
+</p>
 
 ## Cooking
 
@@ -19,5 +22,3 @@ Crops respond to their surroundings. Temperature, water, and weather can matter.
 ## Food storage
 
 Keep food fresh when you can. The food spoilage game rule can be disabled for worlds that prefer simpler survival.
-
-> **[IMAGE: Small farm and kitchen with several Four+ meals.]**
