@@ -1,56 +1,33 @@
 # Getting Started
 
-## Installation
+## Install Four+
 
-Use the Minecraft and NeoForge versions required by the Four+ release you download. The development baseline documented here targets Minecraft 26.3 and NeoForge 26.3.0.99. Install the mod into the `mods` folder for the matching instance. Follow the dependency information on the release page, and keep a backup before updating a world. Curios provides wearable accessory slots; JEI and Jade integrations can make recipes and inspection easier when those mods are available.
+1. Install Minecraft **26.3** and a matching **NeoForge 26.3** loader.
+2. Use a **64-bit Java 25** runtime.
+3. Put the Four+ `.jar` in the `mods` folder of your Minecraft installation.
+4. Install any dependencies listed with the release you downloaded.
+5. Launch the game with your NeoForge profile.
 
-## The first day
+Four+ is still in development. Always check the release page for the exact required versions and dependencies.
 
-1. Collect **pebbles**, **sticks**, a log, and **flint**. The first advancement tracks these individually.
-2. Craft flint scissors. Use them with suitable plant material to make twine.
-3. Craft a stone pickaxe using stone-tool material, twine, and a stick. Four+ changes several familiar recipes, so do not assume every vanilla recipe is unchanged.
-4. Begin copper mining and metallurgy. Follow [Progression and Metallurgy](Progression-and-Metallurgy).
-5. Prepare a small enclosed shelter with walls, a roof, a closed entrance and a well-lit bed. The bed requires block light of at least 8 above it.
+> **[IMAGE: The NeoForge profile and mods folder, with the Four+ mod file highlighted.]**
 
-> **Image needed:** Early-game ground drops, sticks, flint, pebbles and a crafting table. Suggested file: images/starting-materials.png.
+## Start a new world
 
+**A new world is recommended.** Four+ changes resources, progression, biomes, and structures. Some world features only appear in newly generated chunks.
 
-## Early recipes
+## Your first day
 
-**Scissors ×1**
+Collect loose materials, make basic tools, find shelter, and gather food. Early crafting uses more materials and more steps than vanilla Minecraft. You can follow advancements for your next goals.
 
-```text
-··a
-ba·
-·b·
-```
-`a` = Flint; `b` = Stick. `·` = empty.
+Avoid rushing into dangerous areas. Nighttime, weather, and hostile mobs have been changed.
 
-**Twine ×1** — shapeless: Scissors, Any item in `#four:craftable_twine_plants`.
+> **[IMAGE: A first-day shelter with early tools and a campfire.]**
 
-**Stone Pickaxe ×1**
+## Existing worlds
 
-```text
-aaa
-·b·
-·c·
-```
-`a` = Any item in `#four:stone_tools_craftable`; `b` = Twine; `c` = Stick. `·` = empty.
+Back up your world before adding or removing Four+. Removing a mod with custom blocks, items, or world generation may damage a save.
 
-Suitable twine plants include short grass, tall grass, ferns, vines and cattails. See the in-game recipe for the full valid ingredient tag.
+## Multiplayer
 
-## The first night
-
-Natural Overworld mob spawning is suppressed during the first night. Spawners, commands and other spawn sources are not covered by that protection. Use the time to prepare a proper shelter; do not rely on the same protection on later nights.
-
-Sleeping accelerates the Overworld clock instead of instantly skipping the night. The clock moves faster when enough players have fallen asleep; ordinary entity and machine ticks are not accelerated.
-
-> **Image needed:** A compact valid bedroom with closed door, roof and torches. Suggested file: images/first-shelter.png.
-
-
-## Where to go next
-
-Open the advancement screen to find the next goal. From copper, move through tin, bronze, iron, steel and Diamond Steel before entering the Nether. Build a gas mask before Nether travel. For changes to difficulty and visuals, press **O** for Four+ Settings.
-
----
-[Wiki Home](Home) · [Getting Started](Getting-Started) · [Report an issue](https://github.com/TurtleInAHat/Four-Plus-Issues/issues)
+The server and all players need matching versions of Four+ and its required dependencies. Client-only performance mods are optional where compatible.
