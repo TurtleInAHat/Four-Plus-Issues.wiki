@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Install Four+
 
 1. Install Minecraft **26.3** and a matching **NeoForge 26.3** loader.
