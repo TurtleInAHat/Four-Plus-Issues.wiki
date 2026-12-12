@@ -50,5 +50,3 @@ Four+ does not require a performance mod. Compatibility improvements have been m
 ## Servers
 
 For a small private server, start with **4–6 GB of allocated RAM** and increase it for more players, large bases, or high simulation distances. This is a planning estimate, not a tested player limit.
-
-> **[IMAGE: Optional comparison screenshots showing the same scene on low and recommended settings.]**
