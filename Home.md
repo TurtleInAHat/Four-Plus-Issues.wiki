@@ -20,8 +20,6 @@
 
 ## Discover the rest
 
-Four+ has secrets, rare encounters, and hidden progression. This wiki covers everyday mechanics. It does not explain every discovery.
-
 <p align="center">
   <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/90e7e230cdc96c8483a452f07d8dcbe9a14504a5/images/Screenshot%202026-12-11%20232917.png" width="250" alt="Macerator and a Solar Panel">
   <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/90e7e230cdc96c8483a452f07d8dcbe9a14504a5/images/Screenshot%202026-12-11%20232940.png" width="200" alt="Infernium Gear">
