@@ -4,7 +4,7 @@
 
 You can play it alone or with friends. Many features have settings so you can adjust the experience.
 
-> **[IMAGE: Main banner — Four+ logo over an in-game landscape. Full-width image.]**
+![alt]()
 
 ## Start here
 
