@@ -31,5 +31,3 @@ These options cover world events, extreme weather, zombie block breaking, food s
 **Example:** `/gamerule four:cave_ins false`
 
 **Example:** `/gamerule four:speedrunner_mode true`
-
-Some rules affect new events only. They may not remove effects already active in your world. The old minimap rule has been removed.
