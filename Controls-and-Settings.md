@@ -4,8 +4,6 @@ Four+ adds its own group in **Options → Controls → Key Binds**. Find the **F
 
 You can bind keys for features such as the abilities menu, backpack, toolbelt, and vertical slab placement. The actual keys may differ if you changed them.
 
-> **[IMAGE: Controls screen with the Four+ key-bind category open.]**
-
 ## Four+ settings
 
 Open **Four+ Settings** from the mod's settings menu. Depending on your version, available options include:
@@ -22,8 +20,6 @@ Open **Four+ Settings** from the mod's settings menu. Depending on your version,
 
 Changes to client settings normally affect only your game. World rules are separate.
 
-> **[IMAGE: Four+ Settings screen with the white title and tips position option visible.]**
-
 ## Game rules
 
 World owners can change Four+ game rules when making a world or with `/gamerule`. The rules are grouped under **Four+**.
@@ -37,5 +33,3 @@ These options cover world events, extreme weather, zombie block breaking, food s
 **Example:** `/gamerule four:speedrunner_mode true`
 
 Some rules affect new events only. They may not remove effects already active in your world. The old minimap rule has been removed.
-
-> **[IMAGE: Create World → Game Rules with the Four+ category expanded.]**
