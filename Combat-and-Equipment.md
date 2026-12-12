@@ -1,5 +1,3 @@
-Four+ adds weapons, armor, shields, tools, and equipment upgrades.
-
 ## Weapons
 
 There are more weapon choices, including spears and special weapons with different attack styles. Some weapons have abilities that can be selected from the abilities menu.
