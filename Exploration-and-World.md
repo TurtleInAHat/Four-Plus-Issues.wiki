@@ -1,7 +1,3 @@
-## World changes
-
-Four+ adds new places to explore and changes some familiar locations. New blocks, resources, plants, and structures can appear as you travel.
-
 ## The End
 
 The End has more variety, with new terrain, materials, and plant-like formations. Some areas are dangerous, so prepare before exploring far from safety.
