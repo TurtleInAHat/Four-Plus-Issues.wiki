@@ -8,8 +8,6 @@
 
 Four+ is still in development. Always check the release page for the exact required versions and dependencies.
 
-> **[IMAGE: The NeoForge profile and mods folder, with the Four+ mod file highlighted.]**
-
 ## Start a new world
 
 **A new world is recommended.** Four+ changes resources, progression, biomes, and structures. Some world features only appear in newly generated chunks.
