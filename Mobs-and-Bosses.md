@@ -10,8 +10,6 @@ Four+ changes existing enemy behavior and adds new encounters. Zombies can inter
 
 The Wither overhaul is designed as a much more demanding fight than vanilla. The base health constant is **666**; difficulty and later progression can modify the encounter. Expect multiple attack patterns and movement phases. Later difficulty ratings introduce stronger behavior. The boss drops Nether Star Fragments rather than granting a complete Nether Star through the ordinary progression route.
 
-Build a Nether Star with four Nether Star Fragments and a Star Fragment, then activate a beacon to advance toward the End.
-
 > **Image needed:** Wither boss fight showing a projectile pattern, and its fragment reward. Suggested file: images/wither-fight.png.
 
 
