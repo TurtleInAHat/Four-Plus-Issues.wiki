@@ -1,5 +1,3 @@
-Four+ adds machines that help process resources, craft items, and support automated bases.
-
 ## Processing machines
 
 Examples include the electric furnace, macerator, recycler, sawmill, and glass cutter. Some machines offer multiple processing modes.
