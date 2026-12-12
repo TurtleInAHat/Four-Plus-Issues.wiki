@@ -6,14 +6,6 @@ Four+ changes existing enemy behavior and adds new encounters. Zombies can inter
 
 > **Image needed:** A zombie encounter, wall-climbing spider and representative late-game rare mob. Suggested file: images/hostile-mobs.png.
 
-
-## Additional encounters
-
-The Blue Slime, Mimic, Meteor Golem and Queen Bee are examples of the expanded encounter roster. Prepare appropriate equipment, learn their attacks and use the advancement web to follow combat goals. Some creatures are intentionally not documented in detail to preserve exploration.
-
-> **Image needed:** Blue Slime, Mimic, Meteor Golem and Queen Bee. Suggested file: images/custom-encounters.png.
-
-
 ## Wither
 
 The Wither overhaul is designed as a much more demanding fight than vanilla. The base health constant is **666**; difficulty and later progression can modify the encounter. Expect multiple attack patterns and movement phases. Later difficulty ratings introduce stronger behavior. The boss drops Nether Star Fragments rather than granting a complete Nether Star through the ordinary progression route.
