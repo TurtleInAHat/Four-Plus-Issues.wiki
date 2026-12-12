@@ -20,7 +20,7 @@ Collect loose materials, make basic tools, find shelter, and gather food. Early 
 
 Avoid rushing into dangerous areas. Nighttime, weather, and hostile mobs have been changed.
 
-> **[IMAGE: A first-day shelter with early tools and a campfire.]**
+<img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/ddbfc140cc42680004cfe83ab5d902b765760394/images/Screenshot%202026-12-11%20233825.png" width="400" alt="First Day House">
 
 ## Existing worlds
 
