@@ -1,1 +1,1 @@
-[Home](Home) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/four) · [Report an issue](https://github.com/TurtleInAHat/Four-Plus-Issues/issues)
+Four+ Wiki · [Report an issue](https://github.com/TurtleInAHat/Four-Plus-Issues/issues) · Features and requirements may change while Four+ is in development.
