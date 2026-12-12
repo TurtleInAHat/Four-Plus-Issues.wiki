@@ -1,42 +1,33 @@
-# Four+ Wiki
+# Four+
 
-Welcome to the official player guide for **Four+**, a Minecraft overhaul that expands survival, progression, crafting, industry, exploration and late-game combat. This wiki covers the Four+ 2.0.0 development baseline for Minecraft Java Edition 26.3 / NeoForge 26.3.0.99. Released builds may differ; check the version listed on CurseForge.
+**Four+** is a survival overhaul for Minecraft. It expands progression, combat, crafting, exploration, farming, equipment, and world events while keeping Minecraft's blocky style.
 
-![Four+ Title](https://github.com/TurtleInAHat/Four-Plus-Issues/blob/main/images/fourtitle.png)
+You can play it alone or with friends. Many features have settings so you can adjust the experience.
+
+> **[IMAGE: Main banner — Four+ logo over an in-game landscape. Full-width image.]**
 
 ## Start here
 
-If you are beginning a new world, read [Getting Started](Getting-Started) first. Use the advancement web as your guide through the early metal tiers. For ingredients and examples, see the [Recipe Reference](Recipe-Reference); in-game recipe viewing remains the best way to check a particular release.
+- [[Getting Started]] — install Four+ and begin a world.
+- [[System Requirements]] — minimum and recommended hardware.
+- [[Early Game and Progression]] — what has changed in normal survival.
+- [[Controls and Settings]] — controls, settings, and game rules.
+- [[Food and Farming]] — food quality, cooking, and crops.
+- [[Combat and Equipment]] — weapons, armor, shields, and tools.
+- [[Forging and Enchanting]] — upgrading your gear.
+- [[Machines and Technology]] — power and processing.
+- [[Exploration and World]] — biomes, travel, and environment.
+- [[Mobs and Bosses]] — a spoiler-light overview.
+- [[Fishing and Mounts]] — fishing gear and mountcallers.
+- [[Building and Decoration]] — wood, blocks, and decoration.
+- [[Events and Survival]] — weather, nights, and survival effects.
+- [[Multiplayer and Compatibility]] — servers and other mods.
+- [[FAQ and Troubleshooting]] — help with common problems.
 
-## Wiki contents
+## Discover the rest
 
-- [Getting Started](Getting-Started)
-- [Progression and Metallurgy](Progression-and-Metallurgy)
-- [Tools, Weapons and Equipment](Tools-Weapons-and-Equipment)
-- [Forging and Reinforcement](Forging-and-Reinforcement)
-- [Enchanting and Glint Customization](Enchanting-and-Glints)
-- [Machines and Electricity](Machines-and-Electricity)
-- [Farming and Food Quality](Farming-and-Food-Quality)
-- [Fishing and Wildlife](Fishing-and-Wildlife)
-- [Survival Mechanics](Survival-Mechanics)
-- [World Events](World-Events)
-- [Mobs and Bosses](Mobs-and-Bosses)
-- [Dimensions and Exploration](Dimensions-and-Exploration)
-- [Advancements](Advancements)
-- [Configuration and Game Rules](Configuration-and-Game-Rules)
-- [Commands](Commands)
-- [Compatibility and Troubleshooting](Compatibility-and-Troubleshooting)
-- [Frequently Asked Questions](Frequently-Asked-Questions)
-- [Recipe Reference](Recipe-Reference)
+Four+ has secrets, rare encounters, and hidden progression. This wiki covers everyday mechanics. It does not explain every discovery.
 
-## Official links
+> **[IMAGE: Three small screenshots — exploration, equipment, and a machine.]**
 
-- [Four+ on CurseForge](https://www.curseforge.com/minecraft/mc-mods/four)
-- [Official issue tracker](https://github.com/TurtleInAHat/Four-Plus-Issues/issues)
-- [Submit a report or suggestion](https://github.com/TurtleInAHat/Four-Plus-Issues/issues/new/choose)
-
-This guide intentionally avoids spoiling certain discoveries. Entries describe normal survival progression rather than revealing every secret encounter.
-
----
-[Wiki Home](Home) · [Getting Started](Getting-Started) · [Report an issue](https://github.com/TurtleInAHat/Four-Plus-Issues/issues)
-
+**Version:** Minecraft 26.3 · NeoForge 26.3 · Java 25 (current development target). Features may change before release.
