@@ -1,5 +1,3 @@
-# Early Game and Progression
-
 Four+ changes the path from your first tool to late-game equipment. Progression takes more steps than vanilla Minecraft.
 
 ## Early materials
