@@ -10,7 +10,9 @@ Shields come in several material tiers. Stronger shields have more durability an
 
 Look at a shield's tooltip for its stats.
 
-> **[IMAGE: Shield lineup from wood and copper through high-tier metal shields.]**
+<p align="center">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/4babd339b74766140907ff4cf0300b7cde9a14be/images/Screenshot%202026-12-11%20235724.png" width="350" alt="Shield Progression">
+</p>
 
 ## Armor reinforcement
 
@@ -24,4 +26,6 @@ Some tools and weapons can have different handles and forging qualities. Their s
 
 Four+ adds powered tools and equipment for mining, crafting, and travel. Use tooltips and recipe viewers to learn what each item does.
 
-> **[IMAGE: Inventory with one reinforced armor piece, a spear, and a shield tooltip.]**
+<p align="center">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/5263a86bc3733da99fce5fdabf1fd3b10f1636cd/images/Screenshot%202026-12-12%20000732.png" width="350" alt="Kitted Up">
+</p>
