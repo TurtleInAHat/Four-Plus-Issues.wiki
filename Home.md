@@ -29,9 +29,9 @@ You can play it alone or with friends. Many features have settings so you can ad
 Four+ has secrets, rare encounters, and hidden progression. This wiki covers everyday mechanics. It does not explain every discovery.
 
 <p align="center">
-  <img src="images/Screenshot 2026-12-11 232917.png" width="70" alt="Macerator and a Solar Panel">
-  <img src="images/Screenshot 2026-12-11 232940.png" width="70" alt="Infernium Gear">
-  <img src="images/Screenshot 2026-12-11 233121.png" width="70" alt="Landscape">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/90e7e230cdc96c8483a452f07d8dcbe9a14504a5/images/Screenshot%202026-12-11%20232917.png" width="70" alt="Macerator and a Solar Panel">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/90e7e230cdc96c8483a452f07d8dcbe9a14504a5/images/Screenshot%202026-12-11%20232940.png" width="70" alt="Infernium Gear">
+  <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/90e7e230cdc96c8483a452f07d8dcbe9a14504a5/images/Screenshot%202026-12-11%20233121.png" width="70" alt="Landscape">
 </p>
 
 **Version:** Minecraft 26.3 · NeoForge 26.3 · Java 25 (current development target). Features may change before release.
