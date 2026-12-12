@@ -1,5 +1,3 @@
-Four+ changes survival beyond normal hunger and hostile mobs.
-
 ## Night and shelter
 
 The first night and sleeping rules differ from vanilla Minecraft. A proper shelter matters, and sleeping can move the night forward instead of instantly skipping it.
