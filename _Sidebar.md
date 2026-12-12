@@ -1,22 +1,18 @@
-**[Four+ Wiki](Home)**
+**Four+ Wiki**
 
-- [Getting Started](Getting-Started)
-- [Progression and Metallurgy](Progression-and-Metallurgy)
-- [Tools, Weapons and Equipment](Tools-Weapons-and-Equipment)
-- [Forging and Reinforcement](Forging-and-Reinforcement)
-- [Enchanting and Glint Customization](Enchanting-and-Glints)
-- [Machines and Electricity](Machines-and-Electricity)
-- [Farming and Food Quality](Farming-and-Food-Quality)
-- [Fishing and Wildlife](Fishing-and-Wildlife)
-- [Survival Mechanics](Survival-Mechanics)
-- [World Events](World-Events)
-- [Mobs and Bosses](Mobs-and-Bosses)
-- [Dimensions and Exploration](Dimensions-and-Exploration)
-- [Advancements](Advancements)
-- [Configuration and Game Rules](Configuration-and-Game-Rules)
-- [Commands](Commands)
-- [Compatibility and Troubleshooting](Compatibility-and-Troubleshooting)
-- [Frequently Asked Questions](Frequently-Asked-Questions)
-- [Recipe Reference](Recipe-Reference)
-
-[Issue tracker](https://github.com/TurtleInAHat/Four-Plus-Issues/issues)
+- [[Home]]
+- [[Getting Started]]
+- [[System Requirements]]
+- [[Early Game and Progression]]
+- [[Controls and Settings]]
+- [[Food and Farming]]
+- [[Combat and Equipment]]
+- [[Forging and Enchanting]]
+- [[Machines and Technology]]
+- [[Exploration and World]]
+- [[Mobs and Bosses]]
+- [[Fishing and Mounts]]
+- [[Building and Decoration]]
+- [[Events and Survival]]
+- [[Multiplayer and Compatibility]]
+- [[FAQ and Troubleshooting]]
