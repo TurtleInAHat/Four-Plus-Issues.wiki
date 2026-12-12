@@ -1,5 +1,3 @@
-# System Requirements
-
 These are **estimated targets**, not final benchmark results. Performance depends on your world, render distance, graphics settings, and other mods.
 
 ## Minimum
