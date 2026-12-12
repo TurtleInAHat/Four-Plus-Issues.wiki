@@ -4,7 +4,7 @@
 
 You can play it alone or with friends. Many features have settings so you can adjust the experience.
 
-![FOUR+ Title](https://github.com/TurtleInAHat/Four-Plus-Issues/blob/main/images/fourtitle.png)
+<img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/main/images/fourtitle.png" width="400" alt="FOUR+ Title">
 
 ## Start here
 
