@@ -1,5 +1,3 @@
-# Four+
-
 <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/main/images/fourtitle.png" width="400" alt="FOUR+ Title">
 
 ## Start here
