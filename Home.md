@@ -1,9 +1,5 @@
 # Four+
 
-**Four+** is a survival overhaul for Minecraft. It expands progression, combat, crafting, exploration, farming, equipment, and world events while keeping Minecraft's blocky style.
-
-You can play it alone or with friends. Many features have settings so you can adjust the experience.
-
 <img src="https://github.com/TurtleInAHat/Four-Plus-Issues/blob/main/images/fourtitle.png" width="400" alt="FOUR+ Title">
 
 ## Start here
